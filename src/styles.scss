@@ -1,0 +1,8 @@
+@use '@angular/material' as mat;
+@use 'f1-theme' as f1;
+
+@include mat.core();
+@include mat.all-component-themes(f1.$f1-theme);
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; background-color: #f5f5f0; }

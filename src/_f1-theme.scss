@@ -1,0 +1,65 @@
+@use '@angular/material' as mat;
+
+$f1-warm-red: (
+  50: #fce4e0,
+  100: #f7bcb3,
+  200: #f28f80,
+  300: #ed624d,
+  400: #e94026,
+  500: #FF1E00,
+  600: #cc1800,
+  700: #991200,
+  800: #660c00,
+  900: #330600,
+  contrast: (
+    50: #15151e,
+    100: #15151e,
+    200: #15151e,
+    300: #15151e,
+    400: #ffffff,
+    500: #ffffff,
+    600: #ffffff,
+    700: #ffffff,
+    800: #ffffff,
+    900: #ffffff,
+  )
+);
+
+$f1-carbon-black: (
+  50: #e6e6e8,
+  100: #b3b3b9,
+  200: #80808a,
+  300: #4d4d5b,
+  400: #262633,
+  500: #15151E,
+  600: #111118,
+  700: #0d0d12,
+  800: #09090c,
+  900: #050506,
+  contrast: (
+    50: #15151e,
+    100: #15151e,
+    200: #15151e,
+    300: #ffffff,
+    400: #ffffff,
+    500: #ffffff,
+    600: #ffffff,
+    700: #ffffff,
+    800: #ffffff,
+    900: #ffffff,
+  )
+);
+
+$f1-primary: mat.m2-define-palette($f1-carbon-black, 500);
+$f1-accent: mat.m2-define-palette($f1-warm-red, 500);
+$f1-warn: mat.m2-define-palette(mat.$m2-amber-palette, 700);
+
+$f1-theme: mat.m2-define-light-theme((
+  color: (
+    primary: $f1-primary,
+    accent: $f1-accent,
+    warn: $f1-warn,
+  ),
+  typography: mat.m2-define-typography-config(),
+  density: 0
+));
